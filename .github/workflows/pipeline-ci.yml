@@ -1,0 +1,8 @@
+ - name: Análise com SonarCloud 
+        uses: SonarSource/sonarcloud-github-action@v2 
+        with: 
+          args: > 
+            -Dsonar.projectKey=CleversonLiima_pipeline-demo
+            -Dsonar.organization=cleversonliima
+        env: 
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
